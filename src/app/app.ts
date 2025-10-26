@@ -1,9 +1,15 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { HttpClientModule } from '@angular/common/http';
+import { SeriesListComponent } from './series/series-list/series-list.component';
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [
+            
+            HttpClientModule,
+            SeriesListComponent
+          ],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
